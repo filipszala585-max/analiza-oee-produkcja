@@ -13,4 +13,4 @@ Projekt End-to-End prezentujący przepływ danych produkcyjnych od bazy danych p
 * Największy udział w czasie przestojów mają **awaria wrzeciona** oraz **przezbrojenia**.
 
 ## Podgląd dashboardu
-![Dashboard Excel](dashboard_excel.png)
+![Dashboard Excel](image.png)
